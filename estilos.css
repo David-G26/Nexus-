@@ -1,0 +1,127 @@
+/* Fondo y fuente */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff, #ff9a9e);
+    background-size: 400% 400%;
+    animation: fondoAnimado 15s ease infinite;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Animación del fondo degradado */
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Foto de perfil */
+.foto-perfil {
+    margin-top: 30px;
+}
+.foto-perfil img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+/* Título */
+h1 {
+    font-size: 2.5em;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+    position: relative;
+    z-index: 2;
+}
+
+/* Contenedor de botones */
+.botones {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Botones */
+.botones button {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.2em;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.botones button:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+/* Texto sobre mí */
+#sobreMiTexto {
+    display: none;
+    max-width: 420px;
+    margin: 20px auto;
+    background: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 15px;
+    animation: fadeIn 0.4s ease forwards;
+    position: relative;
+    z-index: 2;
+    backdrop-filter: blur(4px);
+}
+
+/* Animación aparición texto */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Emojis cayendo */
+.emoji {
+    position: absolute;
+    top: -50px;
+    font-size: 2rem;
+    animation: caer 5s linear infinite;
+    z-index: 1;
+}
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Créditos */
+.creditos p {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-shadow: 0 0 5px #9966cc, 0 0 10px #9966cc, 0 0 20px #9966cc; /* amatista */
+    animation: parpadeo 2s infinite alternate;
+}
+
+/* Efecto parpadeo tipo neón amatista */
+@keyframes parpadeo {
+    0% { 
+        opacity: 1; 
+        text-shadow: 0 0 5px #9966cc, 0 0 10px #9966cc, 0 0 20px #9966cc; 
+    }
+    50% { 
+        opacity: 0.7; 
+        text-shadow: 0 0 3px #b19cd9, 0 0 6px #b19cd9, 0 0 12px #b19cd9; /* tono lavanda en el centro del parpadeo */
+    }
+    100% { 
+        opacity: 1; 
+        text-shadow: 0 0 5px #9966cc, 0 0 10px #9966cc, 0 0 20px #9966cc; 
+    }
+}

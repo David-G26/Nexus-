@@ -1,0 +1,82 @@
+/* Fuente y ajustes globales */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+    background-size: 400% 400%;
+    animation: fondoAnimado 15s ease infinite;
+    overflow-x: hidden;
+}
+
+/* Animación del fondo degradado */
+@keyframes fondoAnimado {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Título con brillo neón */
+h1 {
+    font-size: 2.5em;
+    margin-top: 30px;
+    color: #fff;
+    text-shadow: 0 0 10px #ff6ec7, 0 0 20px #ff6ec7, 0 0 30px #ff6ec7;
+    animation: brillo 2s infinite alternate;
+}
+@keyframes brillo {
+    from { text-shadow: 0 0 10px #ff6ec7, 0 0 20px #ff6ec7; }
+    to { text-shadow: 0 0 20px #ff99cc, 0 0 40px #ff99cc; }
+}
+
+/* Texto */
+p {
+    font-size: 1.2em;
+    margin: 10px auto 25px;
+    max-width: 600px;
+    background: rgba(0,0,0,0.4);
+    padding: 10px 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+/* Formulario Google */
+iframe {
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* Botón Volver */
+.volver-btn {
+    margin-top: 20px;
+    background: #ff6ec7;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.1em;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+.volver-btn:hover {
+    background: #ff99cc;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff99cc, 0 0 30px #ff99cc;
+}
+
+/* Emojis cayendo */
+.emoji {
+    position: absolute;
+    top: -50px;
+    font-size: 2rem;
+    animation: caer 6s linear infinite;
+    z-index: 1;
+}
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+    }
+}
